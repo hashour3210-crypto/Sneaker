@@ -1,0 +1,147 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+<meta charset="UTF-8">  
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+<title>Sneakers</title>  
+  
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">  
+  
+<style>  
+* {  
+    margin: 0;  
+    padding: 0;  
+    box-sizing: border-box;  
+    font-family: 'Inter', sans-serif;  
+}  
+  
+body {  
+    background: #0f0f0f;  
+    color: white;  
+}  
+  
+/* HEADER */  
+header {  
+    height: 90vh;  
+    display: flex;  
+    flex-direction: column;  
+    justify-content: center;  
+    align-items: center;  
+    background: linear-gradient(135deg, #111, #1a1a1a);  
+    text-align: center;  
+}  
+  
+header h1 {  
+    font-size: 4rem;  
+    font-weight: 700;  
+    letter-spacing: 2px;  
+}  
+  
+header p {  
+    margin-top: 10px;  
+    font-size: 1.2rem;  
+    color: #aaa;  
+}  
+  
+/* SECTION */  
+.section {  
+    padding: 60px 10%;  
+}  
+  
+.section h2 {  
+    font-size: 2rem;  
+    margin-bottom: 30px;  
+}  
+  
+/* GRID */  
+.grid {  
+    display: grid;  
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));  
+    gap: 25px;  
+}  
+  
+/* CARD */  
+.card {  
+    background: #1a1a1a;  
+    border-radius: 15px;  
+    overflow: hidden;  
+    transition: 0.3s;  
+}  
+  
+.card:hover {  
+    transform: translateY(-8px);  
+}  
+  
+.card img {  
+    width: 100%;  
+    height: 220px;  
+    object-fit: cover;  
+}  
+  
+.card h3 {  
+    padding: 15px;  
+    font-size: 1.1rem;  
+}  
+  
+/* FOOTER */  
+footer {  
+    text-align: center;  
+    padding: 30px;  
+    color: #777;  
+    font-size: 0.9rem;  
+}  
+</style>  
+  
+</head>  
+  
+<body>  
+  
+<header>  
+    <h1>Sneakers</h1>  
+    <p>Sport. Style. Precision.</p>  
+</header>  
+  
+<section class="section">  
+    <h2>Collection</h2>  
+  
+    <div class="grid">  
+  
+        <div class="card">  
+            <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db" />  
+            <h3>Jordan 4 Fear</h3>  
+        </div>  
+  
+        <div class="card">  
+            <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519" />  
+            <h3>Jordan 4 Oxidized Green</h3>  
+        </div>  
+  
+        <div class="card">  
+            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a" />  
+            <h3>Jordan 4 SB Navy</h3>  
+        </div>  
+  
+        <div class="card">  
+            <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77" />  
+            <h3>Jordan 3 White Cement</h3>  
+        </div>  
+  
+        <div class="card">  
+            <img src="https://images.unsplash.com/photo-1528701800489-20be3c38c3f5" />  
+            <h3>Jordan 1 Shattered Backboard</h3>  
+        </div>  
+  
+        <div class="card">  
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552" />  
+            <h3>Jordan 1 Midnight Navy</h3>  
+        </div>  
+  
+    </div>  
+</section>  
+  
+<footer>  
+    © 2026 Sneakers Collection  
+</footer>  
+  
+</body>  
+</html>  
